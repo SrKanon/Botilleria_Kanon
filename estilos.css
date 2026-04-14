@@ -1,0 +1,117 @@
+html, body, h1, ul, a{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f6f0;
+}
+
+header {
+    padding: 10px 0; 
+    background-color: #0A0A0A;
+}
+h1 {
+    display: inline-block; 
+    margin: 0;
+    font-size: 45px;  
+    vertical-align: middle; 
+    color: #ffffff;
+    vertical-align: middle;
+}
+
+nav {
+    float: right; 
+    margin-top: 15px; 
+}
+
+
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+    margin-left: 20px;
+    font-size: 30px; 
+    vertical-align: middle;
+}
+nav a:hover {
+    color: #FFF105; 
+    text-decoration: underline; 
+    transition: 0.3s; 
+}
+.logo{
+    float: left; 
+}
+.mi-logo {
+    display: inline-block; 
+    width: 250px; 
+    vertical-align: middle;
+}
+.imagenPrin{
+    width: 80%; 
+    height: auto; 
+    border: 2px solid #333;
+    margin-bottom: 20px;
+}
+    
+.main-principal{
+    text-align: center; 
+    margin-top: 20px;
+}
+
+
+.ImagenLuis {
+    float: left;     
+    width: 23%; 
+    height: auto; 
+    border: 2px solid #333;
+}
+
+
+.caja-datos {
+    float: left;     
+    width: 60%; 
+    margin-left: 5%; 
+    background-color: #ffffff;
+    padding: 20px;
+    border: 3px solid #000;
+    min-height: 350px; 
+}
+
+
+.main-gerente {
+    background-color: #0A0A0A;
+    padding-left: 30px;
+    padding-top: 30px;
+    padding-right: 180px;
+    padding-bottom: 30px;
+    clear: both;     
+    overflow: hidden; 
+    padding-left: 186px;
+}
+
+
+.caja-datos {
+    float: right;    
+    width: 60%; 
+    background-color: #ffffff;
+    padding: 20px;
+    border: 3px solid #000;
+    min-height: 300px; 
+    text-align: center;
+    font-size: 200%;
+}
+
+.Representativa2{
+    padding-top: 25px;
+    width: 100%; 
+    height: auto; 
+    border: 2px solid #333;
+    margin-bottom: 20px;
+}
+header::after {
+    content: "";
+    display: table;
+    clear: both; 
+}
