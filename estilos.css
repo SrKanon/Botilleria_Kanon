@@ -65,7 +65,7 @@ nav a:hover {
     float: left;     
     width: 23%; 
     height: auto; 
-    border: 2px solid #333;
+    border: 2px solid #FFFFFF;
 }
 
 
@@ -110,6 +110,25 @@ nav a:hover {
     border: 2px solid #333;
     margin-bottom: 20px;
 }
+
+footer {
+    clear: both;          
+    width: 80%;           
+    margin: 40px auto;    
+    padding: 25px;        
+    border: 3px solid #333; 
+    text-align: center;   
+    background-color: #0A0A0A ;
+}
+
+footer p {
+    font-size: 20px;      /* Tamaño legible */
+    font-weight: bold;    /* En negrita como en tu imagen */
+    color: #FFFFFF;
+    
+    
+}
+
 header::after {
     content: "";
     display: table;
